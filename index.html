@@ -836,6 +836,8 @@ footer {
 </form>
 
 <script>
+
+<script>
 document.getElementById("nlp-form").addEventListener("submit", async function(e) {
   e.preventDefault();
 
@@ -858,8 +860,9 @@ document.getElementById("nlp-form").addEventListener("submit", async function(e)
       }
     );
 
-   Dziękujemy za dołączenie do NO LIMITS PLAYER! Odewiemy się przed premierą.
+    message.textContent = "Dziękujemy za dołączenie do NO LIMITS PLAYER! Odewiemy się przed premierą.";
     form.reset();
+
   } catch (error) {
     message.textContent = "Nie udało się wysłać formularza. Spróbuj ponownie.";
   }
@@ -867,6 +870,8 @@ document.getElementById("nlp-form").addEventListener("submit", async function(e)
   button.disabled = false;
   button.textContent = "DOŁĄCZ DO LISTY →";
 });
+</script>
+
 </script>
 
   </div>
