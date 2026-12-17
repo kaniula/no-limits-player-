@@ -412,7 +412,42 @@ h2 {
 .contact .button:hover {
   background: #ddd;
 }
+/* EARLY ACCESS */
 
+.early-access {
+  padding: 100px 0;
+  background: #f5f4f0;
+  color: #090909;
+  text-align: center;
+}
+
+.early-access .container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.early-access h2 {
+  font-size: clamp(30px, 5vw, 46px);
+  letter-spacing: 1px;
+  margin: 20px 0;
+}
+
+.early-access p {
+  color: #777;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.early-access iframe {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: 550px;
+  margin: 0 auto;
+  border: none;
+  background: white;
+}
 /* FOOTER */
 
 footer {
@@ -697,12 +732,31 @@ footer {
           <li>Karty treningowe i meczowe do wypełniania</li>
         </ul>
 
-        <a class="button" href="https://forms.gle/g8qeT7pKpATvzqai7" target="_blank">DOŁĄCZ DO EARLY ACCESS <span>→</span></a>
+        <a class="button" href="#early-access">DOŁĄCZ DO EARLY ACCESS <span>→</span></a>
       </div>
     </div>
   </div>
 </section>
+<section class="early-access" id="early-access">
+  <div class="container">
+    <span class="section-label">NO LIMITS PLAYER</span>
+    <h2>DOŁĄCZ DO EARLY ACCESS</h2>
+    <p>
+      Zostaw swój adres e-mail i dowiedz się jako pierwszy
+      o premierze naszego pierwszego produktu.
+    </p>
 
+    <iframe
+      src="https://docs.google.com/forms/d/e/1FAIpQLSdqVmN0c-OICMeTwrvOIjeG3sckb_d9DrJ5XMZDX9VO0IVMuQ/viewform?embedded=true"
+      width="100%"
+      height="550"
+      frameborder="0"
+      marginheight="0"
+      marginwidth="0">
+      Ładuję…
+    </iframe>
+  </div>
+</section>
 <!-- KNOWLEDGE -->
 
 <section id="knowledge">
