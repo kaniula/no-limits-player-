@@ -531,7 +531,50 @@ footer {
   stroke-width: 1.7;
   stroke-linecap: round;
   stroke-linejoin: round;
+.contact {
+  padding: 100px 8%;
+  background: var(--black);
+  color: var(--white);
+  text-align: center;
 }
+
+.contact .section-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.contact .section-label {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.contact h2 {
+  font-size: clamp(32px, 5vw, 52px);
+  margin: 20px 0;
+  letter-spacing: 1px;
+}
+
+.contact p {
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.contact-link {
+  display: inline-block;
+  color: var(--white);
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold);
+  padding: 12px 0;
+  letter-spacing: 1px;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.contact-link:hover {
+  color: var(--gold);
+}}
 </style>
 </head>
 
@@ -714,7 +757,19 @@ footer {
 </section>
 
 </main>
-
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <span class="section-label">NO LIMITS PLAYER</span>
+    <h2>MASZ PYTANIE?</h2>
+    <p>
+      Chcesz dowiedzieć się więcej o naszym projekcie,
+      produkcie lub współpracy? Skontaktuj się z nami.
+    </p>
+    <a href="mailto:nolimitsplayer.nlp@gmail.com" class="contact-link">
+      NAPISZ DO NAS →
+    </a>
+  </div>
+</section>
 <footer>
   <div class="container footer-row">
     <div>© 2026 NO LIMITS PLAYER</div>
