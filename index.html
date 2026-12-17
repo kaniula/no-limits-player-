@@ -1,19 +1,19 @@
+
 <!DOCTYPE html>
 <html lang="pl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NO LIMITS PLAYER — Twój rozwój. Twoja droga.</title>
-<meta name="description" content="NO LIMITS PLAYER — nowoczesna marka wspierająca rozwój młodych piłkarzy. Wiedza, dyscyplina i świadomy trening.">
-<style>
+<title>NO LIMITS PLAYER — YOUR GAME. YOUR FUTURE.</title>
+<meta name="description" content="NO LIMITS PLAYER — narzędzia do świadomego rozwoju młodych piłkarzy.">
 
- 
+<style>
 :root {
   --black: #080808;
   --white: #ffffff;
   --soft: #f5f5f5;
-  --grey: #777777;
-  --line: #e5e5e5;
+  --grey: #737373;
+  --line: #e8e8e8;
 }
 
 * {
@@ -22,15 +22,13 @@
   padding: 0;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   background: var(--white);
   color: var(--black);
   font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 a {
@@ -39,277 +37,382 @@ a {
 }
 
 .container {
-  width: min(1120px, 90%);
+  width: min(1160px, 90%);
   margin: auto;
 }
+
+/* NAVIGATION */
 
 header {
   position: sticky;
   top: 0;
-  z-index: 10;
-  background: rgba(255,255,255,.97);
+  z-index: 20;
+  background: rgba(255,255,255,.96);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
 
 nav {
-  min-height: 76px;
+  min-height: 78px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 25px;
 }
 
 .logo {
+  font-size: 19px;
   font-weight: 900;
   letter-spacing: 1px;
-  font-size: 19px;
+  white-space: nowrap;
 }
 
-.logo span {
-  color: var(--grey);
-}
+.logo span { color: var(--grey); }
 
 .links {
   display: flex;
   gap: 30px;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: bold;
-  letter-spacing: 1px;
+  letter-spacing: 1.5px;
 }
 
 .links a {
   transition: .2s;
 }
 
-.links a:hover {
-  opacity: .5;
-}
+.links a:hover { opacity: .45; }
 
-.hero {
-  min-height: 620px;
-  display: flex;
-  align-items: center;
-  background:
-    linear-gradient(90deg, rgba(255,255,255,.98) 0%, rgba(255,255,255,.88) 45%, rgba(255,255,255,.05) 100%),
-   url('hero.png.jpg') center/cover;
-
-.hero-content {
-  max-width: 720px;
-  padding: 100px 0;
-}
-
-.eyebrow {
-  color: var(--grey);
-  font-size: 11px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-}
-
-h1 {
-  font-size: clamp(48px, 8vw, 88px);
-  line-height: 1.02;
-  letter-spacing: -4px;
-  margin: 24px 0;
-  font-weight: 900;
-}
-
-h1 span {
-  color: var(--grey);
-}
-
-.hero p {
-  max-width: 470px;
-  color: #333;
-  font-size: 16px;
-}
+/* BUTTONS */
 
 .button {
-  display: inline-block;
-  margin-top: 30px;
-  padding: 15px 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 16px 25px;
   background: var(--black);
-  color: var(--white);
+  color: white;
   font-size: 11px;
   font-weight: bold;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  transition: .2s;
+  transition: .25s;
 }
 
 .button:hover {
-  background: #444;
-  transform: translateY(-2px);
+  background: #333;
+  transform: translateY(-3px);
 }
 
-section {
-  padding: 95px 0;
+/* HERO */
+
+.hero {
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.98) 0%, rgba(255,255,255,.87) 43%, rgba(255,255,255,.12) 100%),
+    url('hero.png.jpg') center/cover no-repeat;
   border-bottom: 1px solid var(--line);
 }
 
+.hero-content {
+  max-width: 760px;
+  padding: 110px 0;
+}
+
+.eyebrow,
 .section-label {
-  color: var(--grey);
-  font-size: 11px;
+  font-size: 10px;
+  font-weight: bold;
   letter-spacing: 3px;
   text-transform: uppercase;
-  font-weight: bold;
+  color: var(--grey);
+}
+
+.hero h1 {
+  font-size: clamp(52px, 8vw, 100px);
+  line-height: .98;
+  letter-spacing: -5px;
+  font-weight: 900;
+  margin: 27px 0;
+}
+
+.hero h1 span { color: #777; }
+
+.hero p {
+  max-width: 480px;
+  color: #444;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 110px 0;
+  border-bottom: 1px solid var(--line);
 }
 
 h2 {
-  font-size: clamp(32px, 5vw, 52px);
-  line-height: 1.1;
-  margin: 18px 0;
-  letter-spacing: -1.5px;
+  font-size: clamp(37px, 5vw, 62px);
+  line-height: 1.05;
+  letter-spacing: -2.5px;
+  font-weight: 900;
+  margin: 22px 0;
 }
 
 .intro {
-  color: #555;
-  max-width: 570px;
+  max-width: 580px;
+  color: #666;
+  font-size: 16px;
 }
+
+.section-line {
+  width: 48px;
+  height: 3px;
+  background: var(--black);
+  margin: 28px 0;
+}
+
+/* ABOUT */
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 70px;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 90px;
   align-items: center;
 }
 
+.about-copy { max-width: 650px; }
+
 .about-mark {
-  border: 1px solid var(--line);
-  padding: 55px 25px;
-  text-align: center;
-  background: var(--soft);
+  background: var(--black);
+  color: white;
+  min-height: 330px;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-mark:after {
+  content: "N";
+  position: absolute;
+  right: -15px;
+  bottom: -120px;
+  font-size: 350px;
+  line-height: 1;
+  font-weight: 900;
+  color: rgba(255,255,255,.045);
 }
 
 .about-mark strong {
-  font-size: clamp(25px, 4vw, 43px);
-  letter-spacing: 2px;
+  font-size: clamp(28px, 4vw, 43px);
+  line-height: 1.05;
+  letter-spacing: -1px;
+  position: relative;
+  z-index: 1;
 }
 
 .about-mark span {
-  display: block;
-  color: var(--grey);
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: 4px;
-  margin-top: 12px;
+  color: #aaa;
+  position: relative;
+  z-index: 1;
 }
+
+/* PRODUCT */
+
+.product-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.product-heading .intro { max-width: 370px; }
 
 .product {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 70px;
+  gap: 85px;
   align-items: center;
-  margin-top: 45px;
 }
 
-.book {
-  min-height: 430px;
+.book-stage {
+  min-height: 510px;
   background: var(--soft);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 35px;
+  padding: 40px;
 }
 
-.book img {
-  max-width: 100%;
-  max-height: 430px;
+.book-stage img {
+  display: block;
+  width: 100%;
+  max-width: 330px;
+  max-height: 440px;
   object-fit: contain;
-  box-shadow: 15px 20px 35px rgba(0,0,0,.15);
+  box-shadow: 20px 25px 45px rgba(0,0,0,.18);
 }
 
-.book-cover {
-  width: 245px;
-  min-height: 340px;
-  border: 1px solid #222;
-  box-shadow: 18px 18px 35px rgba(0,0,0,.15);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 25px;
-  background: #080808;
-  color: white;
-}
-
-.book-cover strong {
-  font-size: 23px;
-  line-height: 1.15;
-  letter-spacing: 1px;
-}
-
-.book-cover small {
-  color: white;
-  letter-spacing: 3px;
-}
-
-.book-cover .cover-bottom {
-  font-size: 10px;
-  color: #ccc;
-  letter-spacing: 2px;
-}
+.product-info .section-label { margin-bottom: 17px; }
 
 .product-info h3 {
-  font-size: 30px;
-  line-height: 1.2;
-  margin: 12px 0;
+  font-size: clamp(32px, 4vw, 45px);
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  margin-bottom: 23px;
 }
 
 .product-info p {
-  color: #555;
-  margin: 15px 0;
+  color: #666;
+  margin: 14px 0;
 }
 
-.note {
-  font-size: 12px;
-  color: #777;
-  margin-top: 15px;
+.price {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 24px 0;
+  margin: 27px 0;
 }
+
+.price-label {
+  color: var(--grey);
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.price strong {
+  display: block;
+  font-size: 43px;
+  line-height: 1.2;
+  margin: 5px 0;
+}
+
+.price small {
+  color: var(--grey);
+  font-size: 12px;
+}
+
+.product-list-title {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.product-list {
+  list-style: none;
+  color: #555;
+  font-size: 14px;
+}
+
+.product-list li {
+  padding: 7px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.product-list li:before {
+  content: "—";
+  margin-right: 10px;
+  color: #999;
+}
+
+.product-info .button { margin-top: 28px; }
+
+/* KNOWLEDGE */
+
+.knowledge-heading { margin-bottom: 45px; }
 
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
-  margin-top: 40px;
 }
 
 .card {
-  padding: 30px 25px;
+  padding: 35px 30px;
   border: 1px solid var(--line);
-  background: white;
-  transition: .2s;
+  min-height: 245px;
+  transition: .25s;
 }
 
 .card:hover {
   background: var(--soft);
-  transform: translateY(-3px);
+  transform: translateY(-4px);
 }
 
-.card .number {
-  color: var(--grey);
-  font-size: 12px;
+.card-number {
+  color: #999;
+  font-size: 10px;
   letter-spacing: 2px;
 }
 
 .card h3 {
-  margin: 20px 0 10px;
-  font-size: 19px;
+  font-size: 22px;
+  margin: 28px 0 12px;
+  letter-spacing: -.5px;
 }
 
 .card p {
+  color: #666;
   font-size: 14px;
-  color: #555;
 }
+
+/* FINAL CTA */
 
 .contact {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 30px;
+  background: var(--black);
+  color: white;
+  padding: 90px 0;
 }
 
+.contact-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+}
+
+.contact .section-label { color: #aaa; }
+
+.contact h2 {
+  max-width: 650px;
+  margin-bottom: 18px;
+}
+
+.contact p {
+  color: #aaa;
+  max-width: 530px;
+}
+
+.contact .button {
+  background: white;
+  color: black;
+  white-space: nowrap;
+}
+
+.contact .button:hover {
+  background: #ddd;
+}
+
+/* FOOTER */
+
 footer {
-  padding: 35px 0;
+  padding: 30px 0;
   color: #777;
-  font-size: 11px;
+  font-size: 10px;
+  letter-spacing: 1px;
 }
 
 .footer-row {
@@ -319,29 +422,41 @@ footer {
   flex-wrap: wrap;
 }
 
-@media(max-width:700px) {
+/* MOBILE */
+
+@media(max-width: 760px) {
+  nav {
+    min-height: 68px;
+    flex-wrap: wrap;
+    padding: 13px 0;
+  }
+
+  .logo { font-size: 15px; }
+
   .links {
-    gap: 12px;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
     font-size: 9px;
   }
 
-  .logo {
-    font-size: 13px;
-  }
-
   .hero {
-    min-height: 520px;
+    min-height: 560px;
     background:
-      linear-gradient(90deg, rgba(255,255,255,.96), rgba(255,255,255,.72)),
-      url('hero.png.jpg') center/cover;
-
-  h1 {
-    letter-spacing: -2px;
+      linear-gradient(90deg, rgba(255,255,255,.96), rgba(255,255,255,.75)),
+      url('hero.png.jpg') center/cover no-repeat;
   }
 
-  section {
-    padding: 65px 0;
+  .hero-content { padding: 80px 0; }
+
+  .hero h1 {
+    font-size: clamp(48px, 13vw, 72px);
+    letter-spacing: -3px;
   }
+
+  section { padding: 75px 0; }
+
+  h2 { letter-spacing: -1.5px; }
 
   .about-grid,
   .product {
@@ -349,17 +464,37 @@ footer {
     gap: 35px;
   }
 
-  .cards {
-    grid-template-columns: 1fr;
+  .about-mark { min-height: 240px; }
+
+  .product-heading {
+    display: block;
+    margin-bottom: 35px;
   }
 
-  .contact {
+  .product-heading .intro { margin-top: 20px; }
+
+  .book-stage {
+    min-height: 380px;
+    padding: 30px;
+  }
+
+  .book-stage img { max-height: 330px; }
+
+  .cards { grid-template-columns: 1fr; }
+
+  .card { min-height: auto; }
+
+  .contact-inner {
     display: block;
   }
-}
 
+  .contact .button { margin-top: 30px; }
+
+  .footer-row { flex-direction: column; }
+}
 </style>
 </head>
+
 <body>
 
 <header>
@@ -368,8 +503,8 @@ footer {
       <a class="logo" href="#start">NO LIMITS <span>PLAYER</span></a>
       <div class="links">
         <a href="#about">O NAS</a>
-        <a href="#shop">SKLEP</a>
-        <a href="#knowledge">WIEDZA</a>
+        <a href="#shop">PRODUKT</a>
+        <a href="#knowledge">ROZWÓJ</a>
         <a href="#contact">KONTAKT</a>
       </div>
     </nav>
@@ -377,29 +512,31 @@ footer {
 </header>
 
 <main>
+
+<!-- HERO -->
+
 <section class="hero" id="start">
   <div class="container">
     <div class="hero-content">
       <div class="eyebrow">Football development brand</div>
       <h1>YOUR GAME.<br><span>YOUR FUTURE.</span></h1>
-      <p>Twój rozwój. Twoje decyzje. Twoja droga.
-      Buduj swoją piłkarską przyszłość świadomie — każdego dnia.</p>
-      <a class="button" href="#shop">Odkryj e-book</a>
+      <p>
+        Twój rozwój. Twoje decyzje. Twoja droga.
+        Buduj swoją piłkarską przyszłość świadomie — każdego dnia.
+      </p>
+      <a class="button" href="#shop">ODKRYJ NASZ PRODUKT <span>→</span></a>
     </div>
   </div>
 </section>
 
-
+<!-- ABOUT -->
 
 <section id="about">
   <div class="container about-grid">
-    <div>
-      <div class="section-label">01 — NASZA FILOZOFIA</div>
-
+    <div class="about-copy">
+      <div class="section-label">01 / NASZA FILOZOFIA</div>
       <h2>Więcej niż<br>gra w piłkę.</h2>
-
-      <div style="width:45px;height:3px;background:#080808;margin:25px 0"></div>
-
+      <div class="section-line"></div>
       <p class="intro">
         NO LIMITS PLAYER to coś więcej niż narzędzia do treningu.
         To podejście do rozwoju, które uczy młodych zawodników
@@ -407,8 +544,7 @@ footer {
         dążenia do ich realizacji. Bo droga do lepszego zawodnika
         zaczyna się od decyzji, którą podejmujesz każdego dnia.
       </p>
-
-      <a href="#shop" class="button">POZNAJ NASZ PRODUKT →</a>
+      <a class="button" href="#shop">POZNAJ NASZ PRODUKT <span>→</span></a>
     </div>
 
     <div class="about-mark">
@@ -418,106 +554,131 @@ footer {
   </div>
 </section>
 
-
+<!-- PRODUCT -->
 
 <section id="shop">
   <div class="container">
-    <div class="section-label">NO LIMITS STORE</div>
-    <h2>Narzędzia do rozwoju.</h2>
-    <p class="intro">Poznaj pierwszy produkt NO LIMITS PLAYER.</p>
+    <div class="product-heading">
+      <div>
+        <div class="section-label">02 / NO LIMITS STORE</div>
+        <h2>Narzędzia do<br>Twojego rozwoju.</h2>
+      </div>
+      <p class="intro">
+        Pierwszy produkt NO LIMITS PLAYER.
+        Stworzony z myślą o zawodnikach, którzy chcą rozwijać się
+        świadomie — na boisku i poza nim.
+      </p>
+    </div>
 
-    <div style="display:flex; align-items:center; justify-content:center; gap:55px; flex-wrap:wrap; margin:55px auto; max-width:1000px;">
-
-      <div style="flex:0 1 300px; text-align:center;">
-        <img
-          src="okladka.png"
-          alt="NO LIMITS PLAYER – The Player Development Journal"
-          style="width:100%; max-width:280px; height:auto; display:block; margin:0 auto;"
-        >
+    <div class="product">
+      <div class="book-stage">
+        <img src="okladka.png"
+             alt="NO LIMITS PLAYER — The Player Development Journal">
       </div>
 
-      <div style="flex:1 1 350px; min-width:260px; text-align:left;">
-        <div class="section-label">Pierwszy produkt</div>
-        <h3>30 dni świadomego rozwoju</h3>
+      <div class="product-info">
+        <div class="section-label">THE PLAYER DEVELOPMENT JOURNAL</div>
+        <h3>30 dni świadomego rozwoju.</h3>
 
         <p>
-          E-book dla zawodników, którzy chcą lepiej rozumieć swój rozwój,
-          pracować nad sobą i świadomie budować swoją piłkarską drogę.
+          Praktyczny e-book dla młodych piłkarzy, którzy chcą lepiej
+          rozumieć swój rozwój, pracować nad sobą i świadomie budować
+          swoją piłkarską drogę.
         </p>
 
-        <p>Wiedza, ćwiczenia, planowanie i praca nad mentalnością.</p>
+        <p>
+          Wiedza, ćwiczenia, planowanie i praca nad mentalnością.
+          Wszystko w jednym miejscu.
+        </p>
 
-        
-<div style="margin:25px 0">
-  <div style="color:#555;font-size:12px;letter-spacing:2px;font-weight:bold">CENA PREMIEROWA</div>
-  <div style="font-size:38px;font-weight:bold;margin:5px 0;color:#080808">69,99 zł</div>
-  <div style="color:#777;font-size:12px">Jednorazowy zakup • E-book PDF</div>
-</div>
+        <div class="price">
+          <div class="price-label">CENA PREMIEROWA</div>
+          <strong>69,99 zł</strong>
+          <small>Jednorazowy zakup · E-book PDF</small>
+        </div>
 
-<div style="border-top:1px solid #e5e5e5;padding-top:20px;margin-top:20px">
-  <p style="color:#080808;font-weight:bold;letter-spacing:1px">CO ZNAJDZIESZ W ŚRODKU?</p>
-  <ul style="color:#444;padding-left:20px;margin-top:12px;line-height:1.9">
-    <li>30 dni praktycznych zadań rozwojowych</li>
-    <li>Ćwiczenia w wyznaczaniu celów</li>
-    <li>Narzędzia do analizy treningów i meczów</li>
-    <li>Pracę nad mentalnością i pewnością siebie</li>
-    <li>Planowanie tygodnia i monitorowanie postępów</li>
-    <li>Karty treningowe i meczowe do wypełniania</li>
-  </ul>
-</div>
+        <div class="product-list-title">CO ZNAJDZIESZ W ŚRODKU?</div>
+        <ul class="product-list">
+          <li>30 dni praktycznych zadań rozwojowych</li>
+          <li>Ćwiczenia w wyznaczaniu celów</li>
+          <li>Narzędzia do analizy treningów i meczów</li>
+          <li>Pracę nad mentalnością i pewnością siebie</li>
+          <li>Planowanie tygodnia i monitorowanie postępów</li>
+          <li>Karty treningowe i meczowe do wypełniania</li>
+        </ul>
 
-
-        <a class="button" href="#contact">WKRÓTCE W SPRZEDAŻY</a>
+        <a class="button" href="#contact">WKRÓTCE W SPRZEDAŻY <span>→</span></a>
       </div>
-
     </div>
   </div>
 </section>
- 
 
+<!-- KNOWLEDGE -->
 
 <section id="knowledge">
   <div class="container">
-    <div class="section-label">Knowledge & development</div>
-    <h2>Rozwijaj się świadomie.</h2>
-    <p class="intro">Piłkarski rozwój zaczyna się od właściwych decyzji.</p>
+    <div class="knowledge-heading">
+      <div class="section-label">03 / KNOWLEDGE & DEVELOPMENT</div>
+      <h2>Rozwijaj się<br>świadomie.</h2>
+      <p class="intro">
+        Piłkarski rozwój zaczyna się od właściwych decyzji.
+        Talent to początek. Reszta zależy od Twojej codziennej pracy.
+      </p>
+    </div>
 
     <div class="cards">
       <div class="card">
-        <div class="number">01 / MINDSET</div>
-        <h3>Silna mentalność</h3>
-        <p>Ucz się radzić sobie z presją, wyciągać wnioski z błędów i budować pewność siebie na boisku.</p>
+        <div class="card-number">01 / MINDSET</div>
+        <h3>Silna mentalność.</h3>
+        <p>
+          Ucz się radzić sobie z presją, wyciągać wnioski z błędów
+          i budować pewność siebie na boisku.
+        </p>
       </div>
 
       <div class="card">
-        <div class="number">02 / TRAINING</div>
-        <h3>Świadomy trening</h3>
-        <p>Wyznaczaj konkretne cele, analizuj swoje występy i pracuj nad elementami, które naprawdę wymagają poprawy.</p>
+        <div class="card-number">02 / TRAINING</div>
+        <h3>Świadomy trening.</h3>
+        <p>
+          Wyznaczaj konkretne cele, analizuj swoje występy
+          i pracuj nad elementami wymagającymi poprawy.
+        </p>
       </div>
 
       <div class="card">
-        <div class="number">03 / DISCIPLINE</div>
-        <h3>Codzienna dyscyplina</h3>
-        <p>Buduj dobre nawyki, dbaj o regenerację i pamiętaj, że regularność jest ważniejsza niż chwilowa motywacja.</p>
+        <div class="card-number">03 / DISCIPLINE</div>
+        <h3>Codzienna dyscyplina.</h3>
+        <p>
+          Buduj dobre nawyki, dbaj o regenerację i pamiętaj,
+          że regularność jest ważniejsza niż chwilowa motywacja.
+        </p>
       </div>
     </div>
   </div>
 </section>
 
+<!-- CONTACT -->
 
-
-<p class="intro">
-  Dołącz do świata NO LIMITS PLAYER. Śledź wskazówki,
-  inspiracje i materiały, które pomogą Ci świadomie
-  rozwijać się jako zawodnik.
-</p>
+<section class="contact" id="contact">
+  <div class="container contact-inner">
+    <div>
+      <div class="section-label">04 / YOUR NEXT STEP</div>
+      <h2>Twoja droga.<br>Twój rozwój. Bez limitów.</h2>
+      <p>
+        Dołącz do świata NO LIMITS PLAYER.
+        Śledź nasze materiały i przygotuj się na pierwszy produkt.
+      </p>
+    </div>
+    <a class="button" href="#start">WRÓĆ NA GÓRĘ ↑</a>
+  </div>
+</section>
 
 </main>
 
 <footer>
   <div class="container footer-row">
-    <div>©️ 2026 NO LIMITS PLAYER</div>
-    <div>YOUR DEVELOPMENT. YOUR RULES.</div>
+    <div>© 2026 NO LIMITS PLAYER</div>
+    <div>YOUR GAME. YOUR FUTURE.</div>
   </div>
 </footer>
 
