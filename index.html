@@ -3,111 +3,258 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NO LIMITS PLAYER</title>
+<title>NO LIMITS PLAYER — Twój rozwój. Twoja droga.</title>
+<meta name="description" content="NO LIMITS PLAYER — nowoczesna marka wspierająca rozwój młodych piłkarzy. Wiedza, dyscyplina i świadomy trening.">
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#090909;color:#fff;font-family:Arial,sans-serif}
-header{padding:24px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}
-.logo{font-size:20px;font-weight:900;letter-spacing:2px}
-.logo span,h1 span,h2 span{color:#c6a568}
-nav a{color:white;text-decoration:none;margin-left:22px;font-size:12px}
-.hero{min-height:650px;padding:130px 9%;background:linear-gradient(90deg,#090909 15%,#090909aa),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1600') center/cover}
-.tag{color:#c6a568;letter-spacing:4px;font-size:11px}
-h1{font-size:clamp(43px,8vw,85px);line-height:1.05;font-weight:900}
-.hero p{color:#bbb;max-width:480px;line-height:1.8}
-.btn{display:inline-block;background:#c6a568;color:#090909;padding:16px 27px;text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:1px;margin-top:20px}
-section.content{padding:90px 9%;border-bottom:1px solid #222}
-h2{font-size:38px}
-p{line-height:1.8;color:#aaa}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:#151515;padding:28px;border:1px solid #333}
-.card h3{color:#c6a568}
-.product{background:#151515;padding:40px;border:1px solid #806b43;max-width:650px}
-.product strong{font-size:25px}
-footer{text-align:center;padding:45px;color:#777}
-@media(max-width:650px){
-header{flex-wrap:wrap;gap:15px}
-nav{display:flex;flex-wrap:wrap;gap:12px}
-nav a{margin:0}
-.hero{padding:100px 7%;min-height:570px}
-section.content{padding:65px 7%}
-.cards{grid-template-columns:1fr}
+:root {
+  --black:#090909;
+  --white:#f5f4f0;
+  --gold:#c5a66b;
+  --muted:#99958d;
+  --line:#292825;
+}
+•⁠  ⁠{box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  background:var(--black);
+  color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.6;
+}
+a {color:inherit;text-decoration:none}
+.container {width:min(1120px,90%);margin:auto}
+header {
+  border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:10;
+  background:rgba(9,9,9,.96);
+}
+nav {
+  min-height:76px;display:flex;
+  align-items:center;justify-content:space-between;
+  gap:20px;
+}
+.logo {font-weight:800;letter-spacing:2px;font-size:17px}
+.logo span {color:var(--gold)}
+.links {display:flex;gap:26px;font-size:12px;letter-spacing:1px}
+.links a {color:#ccc;transition:.2s}
+.links a:hover {color:var(--gold)}
+.hero {
+  min-height:640px;display:flex;align-items:center;
+  border-bottom:1px solid var(--line);
+  background:
+  linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.55)),
+  url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+.hero-content {max-width:720px;padding:100px 0}
+.eyebrow {
+  color:var(--gold);font-size:11px;
+  letter-spacing:4px;text-transform:uppercase;
+}
+h1 {
+  font-size:clamp(48px,8vw,94px);
+  line-height:1.02;letter-spacing:-4px;
+  margin:24px 0;
+}
+h1 span {color:var(--gold)}
+.hero p {max-width:470px;color:#c3c0ba;font-size:16px}
+.button {
+  display:inline-block;margin-top:32px;
+  padding:15px 25px;background:var(--gold);
+  color:#090909;font-size:11px;font-weight:bold;
+  letter-spacing:2px;text-transform:uppercase;
+  transition:.2s;
+}
+.button:hover {background:#e0c58f;transform:translateY(-2px)}
+section {padding:100px 0;border-bottom:1px solid var(--line)}
+.section-label {
+  color:var(--gold);font-size:10px;
+  letter-spacing:3px;text-transform:uppercase;
+}
+h2 {font-size:clamp(32px,5vw,52px);line-height:1.1;margin:18px 0}
+.intro {color:var(--muted);max-width:570px}
+.about-grid {
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:70px;align-items:center;
+}
+.about-mark {
+  border:1px solid #49402f;padding:55px 25px;
+  text-align:center;
+}
+.about-mark strong {
+  font-size:clamp(25px,4vw,43px);
+  letter-spacing:3px;
+}
+.about-mark span {display:block;color:var(--gold);font-size:11px;letter-spacing:4px;margin-top:12px}
+.product {
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:70px;align-items:center;margin-top:45px;
+}
+.book {
+  min-height:430px;background:
+  radial-gradient(ellipse at 50% 30%,#333 0%,#111 48%,#080808 100%);
+  border:1px solid #51452e;
+  display:flex;align-items:center;justify-content:center;
+  padding:35px;
+}
+.book-cover {
+  width:245px;min-height:340px;
+  border:1px solid var(--gold);
+  box-shadow:18px 18px 35px #000;
+  display:flex;flex-direction:column;
+  justify-content:space-between;padding:25px;
+  background:linear-gradient(145deg,#171717,#080808);
+}
+.book-cover strong {font-size:23px;line-height:1.15;letter-spacing:1px}
+.book-cover small {color:var(--gold);letter-spacing:3px}
+.book-cover .cover-bottom {font-size:10px;color:#aaa;letter-spacing:2px}
+.product-info h3 {font-size:30px;margin:12px 0}
+.product-info p {color:var(--muted);margin:15px 0}
+.note {font-size:12px;color:#777;margin-top:15px}
+.cards {
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:18px;margin-top:45px;
+}
+.card {padding:30px 25px;border:1px solid var(--line)}
+.card .number {color:var(--gold);font-size:12px;letter-spacing:2px}
+.card h3 {margin:20px 0 10px;font-size:19px}
+.card p {font-size:14px;color:var(--muted)}
+.contact {
+  display:flex;justify-content:space-between;
+  align-items:center;gap:30px;
+}
+footer {padding:35px 0;color:#777;font-size:11px}
+.footer-row {display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:700px) {
+  .links {gap:12px;font-size:9px}
+  .logo {font-size:13px}
+  .hero {min-height:550px}
+  h1 {letter-spacing:-2px}
+  section {padding:70px 0}
+  .about-grid,.product {grid-template-columns:1fr;gap:35px}
+  .cards {grid-template-columns:1fr}
+  .contact {display:block}
 }
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">NO LIMITS <span>PLAYER</span></div>
-<nav>
-<a href="#start">START</a>
-<a href="#sklep">SKLEP</a>
-<a href="#blog">BLOG</a>
-<a href="#materialy">MATERIAŁY</a>
-<a href="#kontakt">KONTAKT</a>
-</nav>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#start">NO LIMITS <span>PLAYER</span></a>
+      <div class="links">
+        <a href="#about">O NAS</a>
+        <a href="#shop">SKLEP</a>
+        <a href="#knowledge">WIEDZA</a>
+        <a href="#contact">KONTAKT</a>
+      </div>
+    </nav>
+  </div>
 </header>
 
 <main>
 <section class="hero" id="start">
-<div class="tag">ŚWIADOMY ROZWÓJ MŁODEGO PIŁKARZA</div>
-<h1>TWÓJ ROZWÓJ.<br><span>TWOJE DECYZJE.</span><br>TWOJA DROGA.</h1>
-<p>Talent daje początek. Dyscyplina, wiedza i codzienna praca pomagają osiągnąć więcej. Zacznij świadomie budować swoją piłkarską przyszłość.</p>
-<a class="btn" href="#sklep">POZNAJ NASZ E-BOOK →</a>
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Football development brand</div>
+      <h1>YOUR GAME.<br><span>YOUR FUTURE.</span></h1>
+      <p>Twój rozwój. Twoje decyzje. Twoja droga.
+      Buduj swoją piłkarską przyszłość świadomie — każdego dnia.</p>
+      <a class="button" href="#shop">Odkryj e-book</a>
+    </div>
+  </div>
 </section>
 
-<section class="content">
-<div class="tag">01 / NASZA FILOZOFIA</div>
-<h2>WIĘCEJ NIŻ <span>PIŁKA.</span></h2>
-<p>NO LIMITS PLAYER to marka stworzona dla młodych piłkarzy w wieku 10–19 lat. Pomagamy rozwijać nie tylko umiejętności na boisku, ale również mentalność, dyscyplinę i świadomość własnego rozwoju.</p>
+<section id="about">
+  <div class="container about-grid">
+    <div>
+      <div class="section-label">Nasza filozofia</div>
+      <h2>Więcej niż<br>gra w piłkę.</h2>
+      <p class="intro">
+        NO LIMITS PLAYER powstało z myślą o młodych zawodnikach,
+        którzy chcą rozwijać się nie tylko na boisku, ale również
+        poza nim. Stawiamy na świadomość, konsekwencję i dobre nawyki.
+      </p>
+    </div>
+    <div class="about-mark">
+      <strong>NO LIMITS<br>PLAYER</strong>
+      <span>DEVELOP YOURSELF</span>
+    </div>
+  </div>
 </section>
 
-<section class="content" id="sklep">
-<div class="tag">02 / SKLEP</div>
-<h2>POZNAJ NASZ <span>PRODUKT.</span></h2>
-<div class="product">
-<div class="tag">NO LIMITS PLAYER / 001</div>
-<h2>THE PLAYER<br><span>DEVELOPMENT GUIDE</span></h2>
-<p>Praktyczny e-book PDF dla młodych piłkarzy, którzy chcą świadomie pracować nad swoim rozwojem.</p>
-<p>Wiedza, wskazówki i narzędzia do wykorzystania na własnej drodze sportowej.</p>
-<strong>JUŻ WKRÓTCE</strong>
-</div>
+<section id="shop">
+  <div class="container">
+    <div class="section-label">NO LIMITS STORE</div>
+    <h2>Narzędzia do rozwoju.</h2>
+    <p class="intro">Poznaj pierwszy produkt NO LIMITS PLAYER.</p>
+
+    <div class="product">
+      <div class="book">
+        <div class="book-cover">
+          <small>NO LIMITS PLAYER</small>
+          <strong>THE<br>PLAYER'S<br>DEVELOPMENT<br>GUIDE</strong>
+          <div class="cover-bottom">YOUR DEVELOPMENT. YOUR RULES.</div>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="section-label">Pierwszy produkt</div>
+        <h3>Kompletny przewodnik młodego piłkarza</h3>
+        <p>
+          E-book dla zawodników, którzy chcą lepiej rozumieć swój rozwój,
+          pracować nad sobą i świadomie budować swoją piłkarską drogę.
+        </p>
+        <p>Wiedza, ćwiczenia, planowanie i praca nad mentalnością.</p>
+        <a class="button" href="#contact">WKRÓTCE W SPRZEDAŻY</a>
+        <div class="note">Produkt cyfrowy • Format PDF</div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="content" id="blog">
-<div class="tag">03 / STREFA WIEDZY</div>
-<h2>ROŚNIJ. UCZ SIĘ. <span>ROZWIJAJ.</span></h2>
-<div class="cards">
-<div class="card"><h3>MENTALNOŚĆ</h3><p>Jak budować pewność siebie i radzić sobie z presją?</p></div>
-<div class="card"><h3>TRENING</h3><p>Dlaczego jakość treningu jest ważniejsza niż sama liczba godzin?</p></div>
-<div class="card"><h3>DYSCYPLINA</h3><p>Jak stworzyć nawyki, które pomagają osiągać cele?</p></div>
-</div>
+<section id="knowledge">
+  <div class="container">
+    <div class="section-label">Knowledge & development</div>
+    <h2>Rozwijaj się świadomie.</h2>
+    <p class="intro">Piłkarski rozwój zaczyna się od właściwych decyzji.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="number">01 / MINDSET</div>
+        <h3>Silna mentalność</h3>
+        <p>Buduj pewność siebie, koncentrację i odporność na trudności.</p>
+      </div>
+      <div class="card">
+        <div class="number">02 / TRAINING</div>
+        <h3>Świadomy trening</h3>
+        <p>Trenuj z celem. Rozumiej, nad czym pracujesz i dlaczego.</p>
+      </div>
+      <div class="card">
+        <div class="number">03 / DISCIPLINE</div>
+        <h3>Codzienna dyscyplina</h3>
+        <p>Małe decyzje i dobre nawyki budują długoterminowy rozwój.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="content" id="materialy">
-<div class="tag">04 / MATERIAŁY</div>
-<h2>TWOJA DROGA. <span>TWOJE NARZĘDZIA.</span></h2>
-<div class="cards">
-<div class="card"><h3>PLAN TYGODNIA</h3><p>Organizacja treningów i regeneracji.</p></div>
-<div class="card"><h3>DZIENNIK PIŁKARZA</h3><p>Analizuj swoje postępy i wyznaczaj cele.</p></div>
-<div class="card"><h3>CELE SPORTOWE</h3><p>Zamieniaj marzenia w konkretne działania.</p></div>
-</div>
-</section>
-
-<section class="content" id="kontakt">
-<div class="tag">05 / KONTAKT</div>
-<h2>BUDUJMY <span>COŚ WIĘCEJ.</span></h2>
-<p>Chcesz dowiedzieć się więcej o NO LIMITS PLAYER?</p>
-<p>Napisz do nas na Instagramie.</p>
-<a class="btn" href="https://instagram.com/" target="_blank">NASZ INSTAGRAM →</a>
+<section id="contact">
+  <div class="container contact">
+    <div>
+      <div class="section-label">Stay connected</div>
+      <h2>Twoja droga.<br>Bez ograniczeń.</h2>
+      <p class="intro">Obserwuj rozwój NO LIMITS PLAYER i bądź na bieżąco.</p>
+    </div>
+    <a class="button" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+  </div>
 </section>
 </main>
 
 <footer>
-<div class="logo">NO LIMITS <span>PLAYER</span></div>
-<p>Twój rozwój. Twoje decyzje. Twoja droga.</p>
-©️ 2026 NO LIMITS PLAYER
+  <div class="container footer-row">
+    <div>©️ 2026 NO LIMITS PLAYER</div>
+    <div>YOUR DEVELOPMENT. YOUR RULES.</div>
+  </div>
 </footer>
+
 </body>
 </html>
