@@ -716,7 +716,87 @@ body.menu-open { overflow: hidden; }
 
   .footer-row { flex-direction: column; }
 }
+.faq {
+  background: #fff;
+  color: #111;
+  padding: 100px 20px;
+}
 
+.faq-heading {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.faq-heading span {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #777;
+}
+
+.faq-heading h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin: 18px 0;
+  letter-spacing: -1px;
+}
+
+.faq-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-list details {
+  border-bottom: 1px solid #e5e5e5;
+  padding: 24px 0;
+}
+
+.faq-list summary {
+  cursor: pointer;
+  list-style: none;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary::after {
+  content: "+";
+  font-size: 23px;
+  font-weight: 300;
+}
+
+.faq-list details[open] summary::after {
+  content: "−";
+}
+
+.faq-list details p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 680px;
+  margin: 18px 0 0;
+}
+
+@media (max-width: 600px) {
+  .faq {
+    padding: 70px 20px;
+  }
+
+  .faq-heading h2 {
+    font-size: 24px;
+  }
+}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -929,7 +1009,47 @@ body.menu-open { overflow: hidden; }
     </a>
   </div>
 </section>
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="faq-heading">
+      <span>NO LIMITS PLAYER</span>
+      <h2>NAJCZĘŚCIEJ ZADAWANE PYTANIA</h2>
+      <p>Wszystko, co warto wiedzieć przed rozpoczęciem.</p>
+    </div>
 
+    <div class="faq-list">
+      <details>
+        <summary>Czym jest NO LIMITS PLAYER?</summary>
+        <p>To projekt stworzony przez osoby związane z piłką nożną. Pomagamy młodym zawodnikom rozwijać się świadomie, wyznaczać cele i pracować nad sobą.</p>
+      </details>
+
+      <details>
+        <summary>Dla kogo przeznaczony jest e-book?</summary>
+        <p>E-book jest przeznaczony dla młodych piłkarzy w wieku 10–19 lat, którzy chcą świadomie pracować nad swoim rozwojem.</p>
+      </details>
+
+      <details>
+        <summary>Co znajdę w e-booku?</summary>
+        <p>30 dni zadań, ćwiczeń i wskazówek pomagających rozwijać mentalność, organizację pracy oraz podejście do treningu.</p>
+      </details>
+
+      <details>
+        <summary>Czy muszę drukować e-book?</summary>
+        <p>Nie. Otrzymujesz plik PDF, z którego możesz korzystać na telefonie, tablecie lub komputerze.</p>
+      </details>
+
+      <details>
+        <summary>Jak otrzymam zakupiony produkt?</summary>
+        <p>Po zakupie otrzymasz dostęp do e-booka w formacie PDF.</p>
+      </details>
+
+      <details>
+        <summary>Czy e-book zastępuje treningi piłkarskie?</summary>
+        <p>Nie. To narzędzie uzupełniające codzienny trening i pomagające lepiej zaplanować własny rozwój.</p>
+      </details>
+    </div>
+  </div>
+</section>
 <footer>
   <div class="container footer-row">
     <div>© 2026 NO LIMITS PLAYER</div>
