@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -6,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NO LIMITS PLAYER — YOUR GAME. YOUR FUTURE.</title>
 <meta name="description" content="NO LIMITS PLAYER — narzędzia do świadomego rozwoju młodych piłkarzy.">
-  <meta name="google-site-verification" content="0sZNasbjvhn8Mwfcea9AKyFDXVNUkowOju9_ru-pJFw" />
+<meta name="google-site-verification" content="0sZNasbjvhn8Mwfcea9AKyFDXVNUkowOju9_ru-pJFw" />
 
 <style>
 :root {
@@ -28,7 +27,7 @@ html { scroll-behavior: smooth; }
 body {
   background: var(--white);
   color: var(--black);
- font-family: 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;
   line-height: 1.65;
 }
 
@@ -41,8 +40,6 @@ a {
   width: min(1160px, 90%);
   margin: auto;
 }
-
-/* NAVIGATION */
 
 header {
   position: sticky;
@@ -78,13 +75,8 @@ nav {
   letter-spacing: 1.5px;
 }
 
-.links a {
-  transition: .2s;
-}
-
+.links a { transition: .2s; }
 .links a:hover { opacity: .45; }
-
-/* BUTTONS */
 
 .button {
   display: inline-flex;
@@ -105,8 +97,6 @@ nav {
   background: #333;
   transform: translateY(-3px);
 }
-
-/* HERO */
 
 .hero {
   min-height: 680px;
@@ -151,8 +141,6 @@ nav {
   margin-bottom: 8px;
 }
 
-/* GENERAL SECTIONS */
-
 section {
   padding: 110px 0;
   border-bottom: 1px solid var(--line);
@@ -179,8 +167,6 @@ h2 {
   background: var(--black);
   margin: 28px 0;
 }
-
-/* ABOUT */
 
 .about-grid {
   display: grid;
@@ -230,8 +216,6 @@ h2 {
   z-index: 1;
 }
 
-/* PRODUCT */
-
 .product-heading {
   display: flex;
   justify-content: space-between;
@@ -269,7 +253,7 @@ h2 {
 
 .product-info .section-label { margin-bottom: 17px; }
 
-.product-info h3 { 
+.product-info h3 {
   font-family: 'Sora', sans-serif;
   font-size: clamp(32px, 4vw, 45px);
   line-height: 1.08;
@@ -334,8 +318,6 @@ h2 {
 
 .product-info .button { margin-top: 28px; }
 
-/* KNOWLEDGE */
-
 .knowledge-heading { margin-bottom: 45px; }
 
 .cards {
@@ -373,8 +355,6 @@ h2 {
   font-size: 14px;
 }
 
-/* FINAL CTA */
-
 .contact {
   background: var(--black);
   color: white;
@@ -399,8 +379,9 @@ h2 {
   color: #aaa;
   max-width: 530px;
 }
-   .contact-email {
-  color: var(--gold) !important;
+
+.contact-email {
+  color: white !important;
   font-size: 15px;
   letter-spacing: 0.5px;
   margin-top: 12px;
@@ -413,10 +394,7 @@ h2 {
   white-space: nowrap;
 }
 
-.contact .button:hover {
-  background: #ddd;
-}
-/* EARLY ACCESS */
+.contact .button:hover { background: #ddd; }
 
 .early-access {
   padding: 100px 0;
@@ -443,7 +421,6 @@ h2 {
   margin-bottom: 35px;
 }
 
-/* EARLY ACCESS FORM */
 .nlp-form {
   max-width: 560px;
   margin: 40px auto 0;
@@ -472,9 +449,7 @@ h2 {
   outline: none;
 }
 
-.nlp-form input[type="email"]:focus {
-  border-color: #c5a66b;
-}
+.nlp-form input[type="email"]:focus { border-color: #111; }
 
 .nlp-consent {
   display: flex !important;
@@ -488,7 +463,7 @@ h2 {
 
 .nlp-consent input {
   margin-top: 4px;
-  accent-color: #c5a66b;
+  accent-color: #111;
 }
 
 .nlp-form button {
@@ -504,9 +479,8 @@ h2 {
 }
 
 .nlp-form button:hover {
-  background: #c5a66b;
-  border-color: #c5a66b;
-  color: #090909;
+  background: #333;
+  border-color: #333;
 }
 
 .nlp-form button:disabled {
@@ -519,7 +493,6 @@ h2 {
   font-size: 13px;
   text-align: center;
 }
-/* FOOTER */
 
 footer {
   padding: 30px 0;
@@ -535,13 +508,140 @@ footer {
   flex-wrap: wrap;
 }
 
-/* MOBILE */
+.social-links {
+  text-align: center;
+  padding: 25px 20px;
+}
 
-@media(max-width: 760px) {
+.social-links p {
+  color: #999;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.social-icons a {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  color: #080808;
+}
+
+.social-icons svg {
+  width: 17px;
+  height: 17px;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* DODATKOWE MENU BOCZNE */
+
+.menu-toggle {
+  width: 42px;
+  height: 42px;
+  padding: 8px;
+  margin-left: 4px;
+  border: 0;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background: #080808;
+  transition: width .25s ease;
+}
+
+.menu-toggle:hover span { width: 29px; }
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: rgba(0,0,0,.42);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .35s ease, visibility .35s ease;
+}
+
+.side-menu {
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  right: 0;
+  width: min(50vw, 620px);
+  min-width: 360px;
+  height: 100vh;
+  height: 100dvh;
+  padding: 105px 58px 50px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform .45s cubic-bezier(.77,0,.18,1);
+  box-shadow: -15px 0 45px rgba(0,0,0,.08);
+}
+
+.side-menu.active { transform: translateX(0); }
+.menu-overlay.active { opacity: 1; visibility: visible; }
+
+.menu-close {
+  position: absolute;
+  top: 24px;
+  right: 32px;
+  border: 0;
+  background: transparent;
+  color: #080808;
+  font-size: 38px;
+  font-weight: 300;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.side-menu a {
+  padding: 19px 0;
+  border-bottom: 1px solid #e8e8e8;
+  color: #080808;
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 600;
+  letter-spacing: -1px;
+  transition: padding-left .25s ease;
+}
+
+.side-menu a:hover { padding-left: 10px; }
+
+body.menu-open { overflow: hidden; }
+
+@media (max-width: 760px) {
   nav {
+    position: relative;
+    padding-right: 48px;
     min-height: 68px;
     flex-wrap: wrap;
-    padding: 13px 0;
   }
 
   .logo { font-size: 15px; }
@@ -552,6 +652,22 @@ footer {
     gap: 8px;
     font-size: 9px;
   }
+
+  .menu-toggle {
+    position: absolute;
+    top: 13px;
+    right: 0;
+    margin: 0;
+  }
+
+  .side-menu {
+    width: 85vw;
+    min-width: 0;
+    padding: 90px 30px 35px;
+  }
+
+  .side-menu a { font-size: 23px; }
+  .menu-close { right: 24px; }
 
   .hero {
     min-height: 560px;
@@ -568,7 +684,6 @@ footer {
   }
 
   section { padding: 75px 0; }
-
   h2 { letter-spacing: -1.5px; }
 
   .about-grid,
@@ -594,102 +709,17 @@ footer {
   .book-stage img { max-height: 330px; }
 
   .cards { grid-template-columns: 1fr; }
-
   .card { min-height: auto; }
 
-  .contact-inner {
-    display: block;
-  }
-
+  .contact-inner { display: block; }
   .contact .button { margin-top: 30px; }
 
   .footer-row { flex-direction: column; }
 }
-.social-links {
-  text-align: center;
-  padding: 25px 20px;
-}
 
-.social-links p {
-  color: #99958d;
-  font-size: 11px;
-  letter-spacing: 3px;
-  margin-bottom: 16px;
-}
-
-.social-icons {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 16px;
-}
-
-.social-icons a {
-  width: 36px;
-  height: 36px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid #44413a;
-  border-radius: 50%;
-  color: #080808;
-}
-
-.social-icons svg {
-  width: 17px;
-  height: 17px;
-  display: block;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-.contact {
-  padding: 100px 8%;
-  background: var(--black);
-  color: var(--white);
-  text-align: center;
-}
-
-.contact .section-inner {
-  max-width: 760px;
-  margin: 0 auto;
-}
-
-.contact .section-label {
-  color: var(--gold);
-  letter-spacing: 3px;
-  font-size: 11px;
-}
-
-.contact h2 {
-  font-size: clamp(32px, 5vw, 52px);
-  margin: 20px 0;
-  letter-spacing: 1px;
-}
-
-.contact p {
-  color: var(--muted);
-  line-height: 1.8;
-  margin-bottom: 32px;
-}
-
-.contact-link {
-  display: inline-block;
-  color: var(--white);
-  text-decoration: none;
-  border-bottom: 1px solid var(--gold);
-  padding: 12px 0;
-  letter-spacing: 1px;
-  font-size: 12px;
-  transition: .3s;
-}
-
-.contact-link:hover {
-  color: var(--gold);
-}}
 </style>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
@@ -700,19 +730,34 @@ footer {
   <div class="container">
     <nav>
       <a class="logo" href="#start">NO LIMITS <span>PLAYER</span></a>
+
       <div class="links">
         <a href="#about">O NAS</a>
         <a href="#shop">PRODUKT</a>
         <a href="#knowledge">ROZWÓJ</a>
         <a href="#contact">KONTAKT</a>
       </div>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="sideMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </nav>
   </div>
 </header>
 
-<main>
+<div class="menu-overlay" id="menuOverlay"></div>
 
-<!-- HERO -->
+<aside class="side-menu" id="sideMenu" aria-hidden="true">
+  <button class="menu-close" id="menuClose" type="button" aria-label="Zamknij menu">×</button>
+  <a href="#about">O NAS</a>
+  <a href="#shop">PRODUKT</a>
+  <a href="#knowledge">ROZWÓJ</a>
+  <a href="#contact">KONTAKT</a>
+</aside>
+
+<main>
 
 <section class="hero" id="start">
   <div class="container">
@@ -727,8 +772,6 @@ footer {
     </div>
   </div>
 </section>
-
-<!-- ABOUT -->
 
 <section id="about">
   <div class="container about-grid">
@@ -753,8 +796,6 @@ footer {
   </div>
 </section>
 
-<!-- PRODUCT -->
-
 <section id="shop">
   <div class="container">
     <div class="product-heading">
@@ -771,8 +812,7 @@ footer {
 
     <div class="product">
       <div class="book-stage">
-        <img src="okladka.png"
-             alt="NO LIMITS PLAYER — The Player Development Journal">
+        <img src="okladka.png" alt="NO LIMITS PLAYER — The Player Development Journal">
       </div>
 
       <div class="product-info">
@@ -811,6 +851,7 @@ footer {
     </div>
   </div>
 </section>
+
 <section class="early-access" id="early-access">
   <div class="container">
     <span class="section-label">NO LIMITS PLAYER</span>
@@ -820,28 +861,101 @@ footer {
       o premierze naszego pierwszego produktu.
     </p>
 
-    
-<form id="nlp-form" class="nlp-form">
-  <label for="nlp-email">Twój adres e-mail</label>
+    <form id="nlp-form" class="nlp-form">
+      <label for="nlp-email">Twój adres e-mail</label>
 
-  <input
-    type="email"
-    id="nlp-email"
-    name="email"
-    placeholder="Wpisz swój adres e-mail"
-    required
-  >
+      <input
+        type="email"
+        id="nlp-email"
+        name="email"
+        placeholder="Wpisz swój adres e-mail"
+        required
+      >
 
-  <label class="nlp-consent">
-    <input type="checkbox" name="consent" value="yes" required>
-    <span>Chcę otrzymać informację o premierze NO LIMITS PLAYER na podany adres e-mail.</span>
-  </label>
+      <label class="nlp-consent">
+        <input type="checkbox" name="consent" value="yes" required>
+        <span>Chcę otrzymać informację o premierze NO LIMITS PLAYER na podany adres e-mail.</span>
+      </label>
 
-  <button type="submit">DOŁĄCZ DO LISTY →</button>
+      <button type="submit">DOŁĄCZ DO LISTY →</button>
+      <p id="nlp-message" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
 
-  <p id="nlp-message" aria-live="polite"></p>
-</form>
+<section id="knowledge">
+  <div class="container">
+    <div class="knowledge-heading">
+      <div class="section-label">03 / TWOJA DROGA</div>
+      <h2>Rozwijaj się<br>świadomie.</h2>
+    </div>
 
+    <div class="cards">
+      <div class="card">
+        <span class="card-number">01 / CEL</span>
+        <h3>Wyznaczaj cele.</h3>
+        <p>Wiedz, do czego dążysz i zaplanuj kolejne kroki swojego rozwoju.</p>
+      </div>
+
+      <div class="card">
+        <span class="card-number">02 / PRACA</span>
+        <h3>Pracuj świadomie.</h3>
+        <p>Wykorzystuj treningi, mecze i codzienne doświadczenia, aby stawać się lepszym zawodnikiem.</p>
+      </div>
+
+      <div class="card">
+        <span class="card-number">03 / POSTĘP</span>
+        <h3>Analizuj postępy.</h3>
+        <p>Wyciągaj wnioski, obserwuj swoje zmiany i konsekwentnie realizuj plan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <span class="section-label">NO LIMITS PLAYER</span>
+    <h2>MASZ PYTANIE?</h2>
+    <p>
+      Chcesz dowiedzieć się więcej o naszym projekcie,
+      produkcie lub współpracy? Skontaktuj się z nami.
+    </p>
+    <p class="contact-email">nolimitsplayer.nlp@gmail.com</p>
+    <a href="mailto:nolimitsplayer.nlp@gmail.com" class="contact-link">
+      NAPISZ DO NAS →
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-row">
+    <div>© 2026 NO LIMITS PLAYER</div>
+    <div>YOUR GAME. YOUR FUTURE.</div>
+  </div>
+
+  <div class="social-links">
+    <p>FOLLOW NO LIMITS PLAYER</p>
+
+    <div class="social-icons">
+      <a href="https://www.instagram.com/no_limits_player/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+
+      <a href="https://www.tiktok.com/@no.limits.player" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M14 3v11a4 4 0 1 1-4-4"/>
+          <path d="M14 3c1 3 3 4 6 4"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
 
 <script>
 document.getElementById("nlp-form").addEventListener("submit", async function(e) {
@@ -877,111 +991,40 @@ document.getElementById("nlp-form").addEventListener("submit", async function(e)
   button.textContent = "DOŁĄCZ DO LISTY →";
 });
 
+(() => {
+  const toggle = document.getElementById('menuToggle');
+  const panel = document.getElementById('sideMenu');
+  const overlay = document.getElementById('menuOverlay');
+  const closeButton = document.getElementById('menuClose');
+
+  if (!toggle || !panel || !overlay || !closeButton) return;
+
+  function openMenu() {
+    panel.classList.add('active');
+    overlay.classList.add('active');
+    document.body.classList.add('menu-open');
+    toggle.setAttribute('aria-expanded', 'true');
+    panel.setAttribute('aria-hidden', 'false');
+    closeButton.focus();
+  }
+
+  function closeMenu() {
+    panel.classList.remove('active');
+    overlay.classList.remove('active');
+    document.body.classList.remove('menu-open');
+    toggle.setAttribute('aria-expanded', 'false');
+    panel.setAttribute('aria-hidden', 'true');
+  }
+
+  toggle.addEventListener('click', openMenu);
+  closeButton.addEventListener('click', closeMenu);
+  overlay.addEventListener('click', closeMenu);
+  panel.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeMenu();
+  });
+})();
 </script>
-
-  </div>
-</section>
-<!-- KNOWLEDGE -->
-
-<section id="knowledge">
-  <div class="container">
-    <div class="knowledge-heading">
-      <div class="section-label">03 / KNOWLEDGE & DEVELOPMENT</div>
-      <h2>Rozwijaj się<br>świadomie.</h2>
-      <p class="intro">
-        Piłkarski rozwój zaczyna się od właściwych decyzji.
-        Talent to początek. Reszta zależy od Twojej codziennej pracy.
-      </p>
-    </div>
-
-    <div class="cards">
-      <div class="card">
-        <div class="card-number">01 / MINDSET</div>
-        <h3>Silna mentalność.</h3>
-        <p>
-          Ucz się radzić sobie z presją, wyciągać wnioski z błędów
-          i budować pewność siebie na boisku.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-number">02 / TRAINING</div>
-        <h3>Świadomy trening.</h3>
-        <p>
-          Wyznaczaj konkretne cele, analizuj swoje występy
-          i pracuj nad elementami wymagającymi poprawy.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-number">03 / DISCIPLINE</div>
-        <h3>Codzienna dyscyplina.</h3>
-        <p>
-          Buduj dobre nawyki, dbaj o regenerację i pamiętaj,
-          że regularność jest ważniejsza niż chwilowa motywacja.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-
-<section class="contact" id="contact">
-  <div class="container contact-inner">
-    <div>
-      <div class="section-label">04 / YOUR NEXT STEP</div>
-      <h2>Twoja droga.<br>Twój rozwój. Bez limitów.</h2>
-      <p>
-        Dołącz do świata NO LIMITS PLAYER.
-        Śledź nasze materiały i przygotuj się na pierwszy produkt.
-      </p>
-    </div>
-    <a class="button" href="#start">WRÓĆ NA GÓRĘ ↑</a>
-  </div>
-</section>
-
-</main>
-<section class="contact" id="contact">
-  <div class="section-inner">
-    <span class="section-label">NO LIMITS PLAYER</span>
-    <h2>MASZ PYTANIE?</h2>
-    <p>
-      Chcesz dowiedzieć się więcej o naszym projekcie,
-      produkcie lub współpracy? Skontaktuj się z nami.
-    </p> 
-    <p class="contact-email">nolimitsplayer.nlp@gmail.com</p>
-    <a href="mailto:nolimitsplayer.nlp@gmail.com" class="contact-link">
-      NAPISZ DO NAS →
-    </a>
-  </div>
-</section>
-<footer>
-  <div class="container footer-row">
-    <div>© 2026 NO LIMITS PLAYER</div>
-    <div>YOUR GAME. YOUR FUTURE.</div>
-  </div> 
- <div class="social-links">
-  <p>FOLLOW NO LIMITS PLAYER</p>
-
-  <div class="social-icons">
-    <a href="https://www.instagram.com/no_limits_player/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <rect x="3" y="3" width="18" height="18" rx="5"/>
-        <circle cx="12" cy="12" r="4"/>
-        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
-      </svg>
-    </a>
-
-    <a href="https://www.tiktok.com/@no.limits.player" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M14 3v11a4 4 0 1 1-4-4"/>
-        <path d="M14 3c1 3 3 4 6 4"/>
-      </svg>
-    </a>
-  </div>
-</div>
-</footer>
 
 </body>
 </html>
